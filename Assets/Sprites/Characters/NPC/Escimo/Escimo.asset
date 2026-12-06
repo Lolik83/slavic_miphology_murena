@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f23158e8ef9c8cc46993c49f2aae219d, type: 3}
+  m_Name: Escimo
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialog
+  npcName: "\u0410\u043B\u0435\u0448\u0430"
+  npcPortrait: {fileID: 8017502717978551786, guid: d9ef3449865fee246b33a28088997e85, type: 3}
+  dialogueLines:
+  - "\u041E, \u0434\u043E\u0431\u0440\u043E\u0435 \u0443\u0442\u0440\u043E"
+  - "\u0421\u043B\u044B\u0448\u0430\u043B \u0443\u0436\u0435 \u043D\u043E\u0432\u043E\u0441\u0442\u044C?"
+  - "\u041D\u0435\u0442? \u0422\u043E\u0433\u0434\u0430 \u0441\u043B\u0443\u0448\u0430\u0439"
+  - "\u0413\u043E\u0432\u043E\u0440\u044F\u0442 \u0432\u0435\u0434\u0443\u043D\u044C\u044F \u0437\u043D\u0430\u0435\u0442 \u043A\u0430\u043A \u0432\u0435\u0440\u043D\u0443\u0442\u044C \u0432\u0435\u0441\u043D\u0443"
+  - "\u0410 \u0442\u043E \u0443\u0436\u0435 \u0430\u043F\u0440\u0435\u043B\u044C, \u0430 \u0441\u043D\u0435\u0433 \u0432\u0441\u0435 \u0435\u0449\u0435 \u0437\u0434\u0435\u0441\u044C"
+  - "\u0421\u0445\u043E\u0434\u0438 \u043A \u043D\u0435\u0439"
+  autoProgressLines: 010101010101y
+  endDialogueLines: 000000000001y
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 4eb4507e2526a5f4ea6f7942b1742685, type: 3}
+  voicePitch: 1
+  choices: []
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 11400000, guid: aa519d5f92d86c246b6637291de5c627, type: 2}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f23158e8ef9c8cc46993c49f2aae219d, type: 3}
+  m_Name: desc
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialog
+  npcName: 
+  npcPortrait: {fileID: 8537202452084475187, guid: 53fc295ab6ec97849829beb3afea72ab, type: 3}
+  dialogueLines:
+  - "\u041C\u043D\u0435 \u043D\u0430\u0434\u043E \u0441\u043D\u0430\u0447\u0430\u043B\u0430 \u043D\u0430\u0439\u0442\u0438 \u0432\u0441\u0435 \u0447\u0430\u0441\u0442\u0438 \u0438 \u043F\u043E\u0433\u043E\u0432\u043E\u0440\u0438\u0442\u044C \u0441 \u0432\u0435\u0434\u0443\u043D\u044C\u0435\u0439"
+  autoProgressLines: 01y
+  endDialogueLines: 01y
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    dialogChoices:
+    - ...
+    nextDialogueIndexes: 
+    givesQuest: 01y
+  questInProgressIndex: 1
+  questCompletedIndex: 0
+  quest: {fileID: 11400000, guid: 7bc769262d59c2349879ae73d8f73749, type: 2}

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f23158e8ef9c8cc46993c49f2aae219d, type: 3}
+  m_Name: TheEnd
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialog
+  npcName: 
+  npcPortrait: {fileID: 8537202452084475187, guid: 53fc295ab6ec97849829beb3afea72ab, type: 3}
+  dialogueLines:
+  - "\u0412\u0441\u0435 \u0434\u043E\u043B\u0436\u043D\u043E \u0437\u0430\u043A\u043E\u043D\u0447\u0438\u0442\u0441\u044F \u0437\u0434\u0435\u0441\u044C"
+  - ' '
+  - "\u041D\u0430\u043A\u043E\u043D\u0435\u0446\u0442\u043E"
+  autoProgressLines: 010101y
+  endDialogueLines: 000101y
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    dialogChoices:
+    - ...
+    nextDialogueIndexes: 01000000i
+    givesQuest: 01y
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 11400000, guid: e95e7c3676ac9f342bbe14ea8a8a01e6, type: 2}

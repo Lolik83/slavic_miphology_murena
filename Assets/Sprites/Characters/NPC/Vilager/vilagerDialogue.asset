@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f23158e8ef9c8cc46993c49f2aae219d, type: 3}
+  m_Name: vilagerDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialog
+  npcName: Villager
+  npcPortrait: {fileID: -7527145504033472756, guid: 15f3a4436c174014fae58d6599877252, type: 3}
+  dialogueLines:
+  - "\u041F\u0440\u0438\u0432\u0435\u0442"
+  - "\u041F\u043E\u043A\u0430"
+  autoProgressLines: 0101y
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: bfaa07d3b1b8da44d8510a3784f324b3, type: 3}
+  voicePitch: 1
