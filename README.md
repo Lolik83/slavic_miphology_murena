@@ -1,4 +1,4 @@
-# slavic_miphology_murena
+# Slavic Mythology: Morena
 
 **Жанр:** Квест / приключение
 
